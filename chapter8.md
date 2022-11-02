@@ -29,6 +29,54 @@
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
+* Data Required for the Final Certification Hardware
+  * Hardware Accomplishment Summary
+  * Hardware Configuration Index
+  * Hardware Configuration Management Records
+  * Hardware Life Cycle Environment Configuration Index
+  * Hardware Process Assurance Records
+  * Hardware Verification Results
+  * Problem Reports
+* Data Required for the Hardware Development
+  * Hardware Configuration Management Records
+  * Hardware Design Data
+  * Hardware Design Schematics
+  * Hardware Life Cycle Environment Configuration Index
+  * Hardware Process Assurance Records
+  * Hardware Requirements
+  * Hardware Requirements Design and HDL Code Standards
+  * Hardware Review and Analysis Procedures
+  * Hardware Review and Analysis Results
+  * Hardware Tool Qualification Data
+  * Hardware Traceability Data
+  * HDL
+  * Problem Reports
+* Data Required for the Hardware Planning Review
+  * Hardware Configuration Management Plan
+  * Hardware Design Plan
+  * Hardware Process Assurance Plan
+  * Hardware Process Assurance Records
+  * Hardware Requirements Design HDL Code Validation and Verification and Archive Standards
+  * Hardware Validation Plan
+  * Hardware Verification Plan
+  * Plan for Hardware Aspects of Certification
+  * Supplier Management Plan
+  * Tool Qualification Plans
+* Data Required for the Hardware Verification
+  * Hardware Configuration Management Records
+  * Hardware Design Representation Data
+  * Hardware Design Schematics
+  * Hardware Life Cycle Environment Configuration Index
+  * Hardware Process Assurance Records
+  * Hardware Requirements Data
+  * Hardware Tool Qualification Data
+  * Hardware Verification Procedures
+  * Hardware Verification Results
+  * HDL
+  * Problem Reports
+
+.. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
+
 | Data Required for the Hardware Planning Review                                            |
 |:------------------------------------------------------------------------------------------|
 | Plan for Hardware Aspects of Certification                                                |
@@ -42,6 +90,22 @@
 | Tool Qualification Plans                                                                  |
 | Supplier Management Plan                                                                  |
 :Data Required for the Hardware Planning Review
+
+.. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
+
+| Data Required for the Hardware Planning Object                                            |
+|:------------------------------------------------------------------------------------------|
+| Plan for Hardware Aspects of Certification                                                |
+| Hardware Design Plan                                                                      |
+| Hardware Validation Plan                                                                  |
+| Hardware Verification Plan                                                                |
+| Hardware Configuration Management Plan                                                    |
+| Hardware Process Assurance Plan                                                           |
+| Hardware Process Assurance Records                                                        |
+| Hardware Requirements, Design, HDL Code, Validation & Verification, and Archive Standards |
+| Tool Qualification Plans                                                                  |
+| Supplier Management Plan                                                                  |
+:Data Required for the Hardware Planning Object
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
@@ -115,6 +179,24 @@
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
+| Data Required for the Hardware Development Object    |
+|:-----------------------------------------------------|
+| Hardware Requirements, Design and HDL Code Standards |
+| Hardware Requirements                                |
+| Hardware Design Data                                 |
+| HDL or Hardware Design Schematics                    |
+| Hardware Traceability Data                           |
+| Hardware Review and Analysis Procedures              |
+| Hardware Review and Analysis Results                 |
+| Hardware Life Cycle Environment Configuration Index  |
+| Problem Reports                                      |
+| Hardware Configuration Management Records            |
+| Hardware Process Assurance Records                   |
+| Hardware Tool Qualification Data                     |
+:Data Required for the Hardware Development Object
+
+.. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
+
 #### Hardware Requirements
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
@@ -155,7 +237,8 @@
 |:----------------------------------------------------|
 | Hardware Requirements Data                          |
 | Hardware Design Representation Data                 |
-| HDL or Hardware Design Schematics                   |
+| Hardware Description Language                       |
+| Hardware Design Schematics                          |
 | Hardware Verification Procedures                    |
 | Hardware Verification Results                       |
 | Hardware Life Cycle Environment Configuration Index |
@@ -164,6 +247,23 @@
 | Hardware Process Assurance Records                  |
 | Hardware Tool Qualification Data                    |
 :Data Required for the Hardware Verification Review
+
+.. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
+
+| Data Required for the Hardware Verification Object  |
+|:----------------------------------------------------|
+| Hardware Requirements Data                          |
+| Hardware Design Representation Data                 |
+| Hardware Description Language                       |
+| Hardware Design Schematics                          |
+| Hardware Verification Procedures                    |
+| Hardware Verification Results                       |
+| Hardware Life Cycle Environment Configuration Index |
+| Problem Reports                                     |
+| Hardware Configuration Management Records           |
+| Hardware Process Assurance Records                  |
+| Hardware Tool Qualification Data                    |
+:Data Required for the Hardware Verification Object
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
@@ -220,7 +320,66 @@
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
+| Data Required for the Final Certification Hardware Object |
+|:----------------------------------------------------------|
+| Hardware Verification Results                             |
+| Hardware Life Cycle Environment Configuration Index       |
+| Hardware Configuration Index                              |
+| Problem Reports                                           |
+| Hardware Configuration Management Records                 |
+| Hardware Process Assurance Records                        |
+| Hardware Accomplishment Summary                           |
+:Data Required for the Final Certification Hardware Object
+
+.. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
+
 ## SOFTWARE DESIGN LIFECYCLE DATA
+
+.. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
+
+* Data Required for the Final Certification Software
+  * Problem Reports
+  * Software Accomplishment Summary
+  * Software Configuration Index
+  * Software Configuration Management Records
+  * Software Life Cycle Environment Configuration Index
+  * Software Process Assurance Records
+  * Software Verification Results
+* Data Required for the Software Development
+  * Problem Reports
+  * Programming Language
+  * Software Configuration Management Records
+  * Software Design Data
+  * Software Life Cycle Environment Configuration Index
+  * Software Process Assurance Records
+  * Software Requirements
+  * Software Requirements Design and Source Code Standards
+  * Software Review and Analysis Procedures
+  * Software Review and Analysis Results
+  * Software Tool Qualification Data
+  * Software Traceability Data
+* Data Required for the Software Planning Review
+  * Plan for Software Aspects of Certification
+  * Software Configuration Management Plan
+  * Software Design Plan
+  * Software Process Assurance Plan
+  * Software Process Assurance Records
+  * Software Requirements Design Source Code Validation and Verification and Archive Standards
+  * Software Validation Plan
+  * Software Verification Plan
+  * Supplier Management Plan
+  * Tool Qualification Plans
+* Data Required for the Software Verification
+  * Problem Reports
+  * Programming Language
+  * Software Configuration Management Records
+  * Software Design Representation Data
+  * Software Life Cycle Environment Configuration Index
+  * Software Process Assurance Records
+  * Software Requirements Data
+  * Software Tool Qualification Data
+  * Software Verification Procedures
+  * Software Verification Results
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
@@ -241,6 +400,22 @@
 | Tool Qualification Plans                                                                     |
 | Supplier Management Plan                                                                     |
 :Data Required for the Software Planning Review
+
+.. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
+
+| Data Required for the Software Planning Object                                               |
+|:---------------------------------------------------------------------------------------------|
+| Plan for Software Aspects of Certification                                                   |
+| Software Design Plan                                                                         |
+| Software Validation Plan                                                                     |
+| Software Verification Plan                                                                   |
+| Software Configuration Management Plan                                                       |
+| Software Process Assurance Plan                                                              |
+| Software Process Assurance Records                                                           |
+| Software Requirements, Design, Source Code, Validation & Verification, and Archive Standards |
+| Tool Qualification Plans                                                                     |
+| Supplier Management Plan                                                                     |
+:Data Required for the Software Planning Object
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
@@ -310,6 +485,24 @@
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
+| Data Required for the Software Development Object       |
+|:--------------------------------------------------------|
+| Software Requirements, Design and Source Code Standards |
+| Software Requirements                                   |
+| Software Design Data                                    |
+| Software Source Code                                    |
+| Software Traceability Data                              |
+| Software Review and Analysis Procedures                 |
+| Software Review and Analysis Results                    |
+| Software Life Cycle Environment Configuration Index     |
+| Problem Reports                                         |
+| Software Configuration Management Records               |
+| Software Process Assurance Records                      |
+| Software Tool Qualification Data                        |
+:Data Required for the Software Development Object
+
+.. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
+
 #### Software Requirements
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
@@ -338,7 +531,7 @@
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
-###### Software/Software Interface Data
+###### Hardware/Software Interface Data
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
@@ -347,6 +540,22 @@
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
 | Data Required for the Software Verification Review  |
+|:----------------------------------------------------|
+| Software Requirements Data                          |
+| Software Design Representation Data                 |
+| Software Source Code                                |
+| Software Verification Procedures                    |
+| Software Verification Results                       |
+| Software Life Cycle Environment Configuration Index |
+| Problem Reports                                     |
+| Software Configuration Management Records           |
+| Software Process Assurance Records                  |
+| Software Tool Qualification Data                    |
+:Data Required for the Software Verification Review
+
+.. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
+
+| Data Required for the Software Verification Object  |
 |:----------------------------------------------------|
 | Software Requirements Data                          |
 | Software Design Representation Data                 |
@@ -412,5 +621,18 @@
 | Software Process Assurance Records                        |
 | Software Accomplishment Summary                           |
 :Data Required for the Final Certification Software Review
+
+.. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
+
+| Data Required for the Final Certification Software Object |
+|:----------------------------------------------------------|
+| Software Verification Results                             |
+| Software Life Cycle Environment Configuration Index       |
+| Software Configuration Index                              |
+| Problem Reports                                           |
+| Software Configuration Management Records                 |
+| Software Process Assurance Records                        |
+| Software Accomplishment Summary                           |
+:Data Required for the Final Certification Software Object
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
