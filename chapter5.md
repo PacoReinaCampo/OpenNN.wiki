@@ -20,7 +20,7 @@ ${ {y} (t) = {C} (t) {x} (t) + {D} (t) {u} (t)}$
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
-* HARDWARE/HARDWARE DESIGN
+* HARDWARE/SOFTWARE DESIGN
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
@@ -32,6 +32,8 @@ ${ {y} (t) = {C} (t) {x} (t) + {D} (t) {u} (t)}$
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
+**A. FRONT-END ENGINEERING**
+
 **1. System Level (SystemC/SystemVerilog)**
 
 The System Level abstraction of a system only looks at its biggest building blocks like processing units or peripheral devices. At this level the circuit is usually described using traditional programming languages like SystemC or SystemVerilog. Sometimes special software libraries are used that are aimed at simulation circuits on the system level. The IEEE 1685-2009 standard defines the IP-XACT file format that can be used to represent designs on the system level and building blocks that can be used in such system level designs.
@@ -41,6 +43,8 @@ The System Level abstraction of a system only looks at its biggest building bloc
 At the Behavioural Level abstraction a language aimed at hardware description such as Verilog or VHDL is used to describe the circuit, but so-called behavioural modeling is used in at least part of the circuit description. In behavioural modeling there must be a language feature that allows for imperative programming to be used to describe data paths and registers. This is the always -block in Verilog and the process -block in VHDL.
 
 A design in Register Transfer Level representation is usually stored using HDLs like Verilog and VHDL. But only a very limited subset of features is used, namely minimalistic always blocks (Verilog) or process blocks (VHDL) that model the register type used and unconditional assignments for the datapath logic. The use of HDLs on this level simplifies simulation as no additional tools are required to simulate a design in Register Transfer Level representation.
+
+**B. BACK-END ENGINEERING**
 
 **3. Logical Gate**
 
@@ -535,7 +539,42 @@ sudo make install
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
+**Building OR1KSIM**
+
+type:
+```
+export PATH=/opt/or1k-elf-gcc/bin:${PATH}
+
+git clone --recursive https://github.com/openrisc/or1ksim
+
+mkdir build
+cd build
+../configure --target=or1k --prefix=/opt/or1k-elf-gcc
+make
+sudo make install
+```
+
+.. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
+
+
 ##### Software Engineers Compiler
+
+.. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
+
+**Building OR1KSIM**
+
+type:
+```
+export PATH=/opt/or1k-app-gcc/bin:${PATH}
+
+git clone --recursive https://github.com/openrisc/or1ksim
+
+mkdir build
+cd build
+../configure --target=or1k --prefix=/opt/or1k-app-gcc
+make
+sudo make install
+```
 
 .. ....... ........ ........ ....... .. ........... ...... .... .. ...... ..... .. ..... .... ........ ... ...... . ... .... .. ......... ........... .... .... ........ .. .... . ..... ....... .... ... ........ .... ............ .. ... ... ....... .. ...... .... ... .... ....... .. ..... ... .... ....... ... ....... ......... ..... .......... ....... ..... ....... ... ....... ... ....... ..... ..... .... . ........ .. ... ..... ......... .. ........ ..... ....... .......... .......... ... ........ .. ... ..... .. ........ ..... .......... .... ... ...... .. .....
 
@@ -545,7 +584,7 @@ sudo make install
 
 type:
 ```
-sudo apt install device-tree-compiler libglib2.0-dev libpixman-1-dev pkg-config
+sudo apt install device-tree-compiler libboost-all-dev libglib2.0-dev libpixman-1-dev pkg-config
 ```
 
 ##### Hardware Engineers Compiler: Spike
@@ -563,7 +602,7 @@ git clone --recursive https://github.com/riscv/riscv-pk
 cd riscv-pk
 mkdir build
 cd build
-../configure --prefix=/opt/riscv-elf-gcc --host=riscv64-unknown-elf
+../configure --prefix=/opt/riscv-elf-gcc --host=riscv64-unknown-elf --with-arch=rv64gc_zifencei
 make
 sudo make install
 ```
@@ -594,12 +633,12 @@ sudo make install
 
 type:
 ```
-export PATH=/opt/riscv-elf-gcc/bin:${PATH}
+export PATH=/opt/riscv-app-gcc/bin:${PATH}
 
 git clone --recursive https://github.com/qemu/qemu
 
 cd qemu
-./configure --prefix=/opt/riscv-elf-gcc \
+./configure --prefix=/opt/riscv-app-gcc \
 --target-list=riscv64-softmmu,riscv32-softmmu,riscv64-linux-user,riscv32-linux-user
 make
 sudo make install
@@ -678,11 +717,7 @@ cd riscv-gnu-toolchain
 sudo make clean
 sudo make
 
-./configure --prefix=/opt/riscv-elf-gcc
-sudo make clean
-sudo make linux
-
-./configure --prefix=/opt/riscv-elf-gcc --enable-multilib
+./configure --prefix=/opt/riscv-app-gcc --enable-multilib
 sudo make clean
 sudo make linux
 ```
@@ -703,11 +738,7 @@ cd riscv-gnu-toolchain
 sudo make clean
 sudo make
 
-./configure --prefix=/opt/riscv-elf-g++
-sudo make clean
-sudo make linux
-
-./configure --prefix=/opt/riscv-elf-g++ --enable-multilib
+./configure --prefix=/opt/riscv-app-g++ --enable-multilib
 sudo make clean
 sudo make linux
 ```
